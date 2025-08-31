@@ -1,0 +1,369 @@
+<mvc:View controllerName="com.reservation.calik.kosovaapp1.controller.MainView" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:f="sap.f"
+	xmlns:layout="sap.ui.layout" xmlns:fb="sap.ui.comp.filterbar" xmlns:core="sap.ui.core" xmlns:svm="sap.ui.comp.smartvariants" height="100%">
+	<f:DynamicPage id="dynamicPageId" headerExpanded="{/headerExpanded}" showFooter="true" toggleHeaderOnTitleClick="{/titleClickable}">
+		<!-- DynamicPage Title -->
+		<f:title>
+			<f:DynamicPageTitle>
+				<f:heading>
+					<Title text="Reservation Process"/>
+				</f:heading>
+				<!-- <f:expandedContent>
+            <Label text="This is a subheading"/>
+          </f:expandedContent>
+          <f:snappedContent>
+            <Label text="This is a subheading"/>
+          </f:snappedContent>
+          <f:snappedTitleOnMobile>
+            <Title text="This is a subheading"/>
+          </f:snappedTitleOnMobile>
+          <f:content>
+            <OverflowToolbar>
+              <GenericTag text="SR" status="Error" press="onPressOpenPopover" design="StatusIconHidden">
+                <ObjectNumber number="2" unit="M" emphasized="false" state="Error"/>
+              </GenericTag>
+            </OverflowToolbar>
+          </f:content> -->
+			</f:DynamicPageTitle>
+		</f:title>
+		<!-- DynamicPage Header -->
+		<f:header>
+			<f:DynamicPageHeader pinnable="true">
+				<!-- <layout:HorizontalLayout allowWrapping="true"> -->
+				<RadioButtonGroup id="rbg3" columns="5" valueState="Error" select="onSelectRadioButton" class="sapUiMediumMarginBottom">
+					<RadioButton id="RB3-1" text="Creating / Changing Approval Document"/>
+					<RadioButton id="RB3-2" text="Document Approving"/>
+					<RadioButton id="RB3-3" text="Posting Goods Movement"/>
+				</RadioButtonGroup>
+				<!-- </layout:HorizontalLayout> -->
+				<f:content>
+					<fb:FilterBar id="filterbar" persistencyKey="myPersKey" useToolbar="false" search=".onSearch" filterChange=".onFilterChange"
+						afterVariantLoad=".onAfterVariantLoad">
+						<fb:filterGroupItems>
+							<fb:FilterGroupItem name="Material" label="Material" groupName="Group1" visibleInFilterBar="true">
+								<fb:control>
+									<MultiInput id="idMaterialInput" width="auto" valueHelpRequest=".onMaterialValueHelpRequest"
+										suggestionRows="{ path: 'mainModel>/MATNR', length: 1000 }" suggestionItemSelected="onSelectSuggestionMat">
+										<suggestionColumns>
+											<Column>
+												<Label text="Material Code"/>
+											</Column>
+											<Column>
+												<Label text="Material Name"/>
+											</Column>
+										</suggestionColumns>
+										<suggestionRows>
+											<ColumnListItem>
+												<Label text="{mainModel>DdTextId}"/>
+												<Label text="{mainModel>Ddtext}"/>
+											</ColumnListItem>
+										</suggestionRows>
+									</MultiInput>
+								</fb:control>
+							</fb:FilterGroupItem>
+							<fb:FilterGroupItem name="Plant" label="Plant" groupName="Group1" visibleInFilterBar="true">
+								<fb:control>
+									<MultiInput id="idPlantInput" width="auto" valueHelpRequest=".onPlantValueHelpRequest"
+										suggestionRows="{ path: 'mainModel>/PLANT', length: 1000 }" suggestionItemSelected="onSelectSuggestionPlant">
+										<suggestionColumns>
+											<Column>
+												<Label text="Plant Code"/>
+											</Column>
+											<Column>
+												<Label text="Plant"/>
+											</Column>
+										</suggestionColumns>
+										<suggestionRows>
+											<ColumnListItem>
+												<Label text="{mainModel>DdTextId}"/>
+												<Label text="{mainModel>Ddtext}"/>
+											</ColumnListItem>
+										</suggestionRows>
+									</MultiInput>
+								</fb:control>
+							</fb:FilterGroupItem>
+							<fb:FilterGroupItem name="Storage Location" label="Storage Location" groupName="Group1" visibleInFilterBar="true">
+								<fb:control>
+									<MultiInput id="idStorageInput" width="auto" valueHelpRequest=".onStorageValueHelpRequest"
+										suggestionRows="{ path: 'mainModel>/STORAGE', length: 1000 }" suggestionItemSelected="onSelectSuggestionStorage">
+										<suggestionColumns>
+											<Column>
+												<Label text="Storage Loc. Code"/>
+											</Column>
+											<Column>
+												<Label text="Storage Loc. Name"/>
+											</Column>
+										</suggestionColumns>
+										<suggestionRows>
+											<ColumnListItem>
+												<Label text="{mainModel>DdTextId}"/>
+												<Label text="{mainModel>Ddtext}"/>
+											</ColumnListItem>
+										</suggestionRows>
+									</MultiInput>
+								</fb:control>
+							</fb:FilterGroupItem>
+							<fb:FilterGroupItem name="Project" label="Project" groupName="Group1" visibleInFilterBar="true">
+								<fb:control>
+									<MultiInput id="idProjectInput" width="auto" valueHelpRequest=".onProjectValueHelpRequest"
+										suggestionRows="{ path: 'mainModel>/PROJECT', length: 1000 }" suggestionItemSelected="onSelectSuggestionProject">
+										<suggestionColumns>
+											<Column>
+												<Label text="Project Code"/>
+											</Column>
+											<Column>
+												<Label text="Project Name"/>
+											</Column>
+										</suggestionColumns>
+										<suggestionRows>
+											<ColumnListItem>
+												<Label text="{mainModel>DdTextId}"/>
+												<Label text="{mainModel>Ddtext}"/>
+											</ColumnListItem>
+										</suggestionRows>
+									</MultiInput>
+								</fb:control>
+							</fb:FilterGroupItem>
+							<fb:FilterGroupItem name="Destination Plant" label="Destination Plant" groupName="Group1" visibleInFilterBar="true">
+								<fb:control>
+									<MultiInput id="idDestinationInput" width="auto" valueHelpRequest=".onDestPlantValueHelpRequest"
+										suggestionRows="{ path: 'mainModel>/PLANT', length: 1000 }" suggestionItemSelected="onSelectSuggestionDestPlant">
+										<suggestionColumns>
+											<Column>
+												<Label text="Destination Plant Code"/>
+											</Column>
+											<Column>
+												<Label text="Destination Plant Name"/>
+											</Column>
+										</suggestionColumns>
+										<suggestionRows>
+											<ColumnListItem>
+												<Label text="{mainModel>DdTextId}"/>
+												<Label text="{mainModel>Ddtext}"/>
+											</ColumnListItem>
+										</suggestionRows>
+									</MultiInput>
+								</fb:control>
+							</fb:FilterGroupItem>
+							<fb:FilterGroupItem name="Destination Storage Location" label="Destination Storage Location" groupName="Group1" visibleInFilterBar="true">
+								<fb:control>
+									<MultiInput id="idDestinationStorageInput" width="auto" valueHelpRequest=".onDestStorageValueHelpRequest"
+										suggestionRows="{ path: 'mainModel>/LGORT', length: 1000 }">
+										<suggestionColumns>
+											<Column>
+												<Label text="Destination Storage Code"/>
+											</Column>
+											<Column>
+												<Label text="Destination Storage Name"/>
+											</Column>
+										</suggestionColumns>
+										<suggestionRows>
+											<ColumnListItem>
+												<Label text="{mainModel>DdTextId}"/>
+												<Label text="{mainModel>Ddtext}"/>
+											</ColumnListItem>
+										</suggestionRows>
+									</MultiInput>
+								</fb:control>
+							</fb:FilterGroupItem>
+							<fb:FilterGroupItem name="Requester" label="Requester" groupName="Group1" visibleInFilterBar="true">
+								<fb:control>
+									<MultiInput id="idRequesterInput" width="auto" valueHelpRequest=".onRequesterValueHelpRequest"
+										suggestionRows="{ path: 'mainModel>/REQUESTER', length: 1000 }" suggestionItemSelected="onSelectSuggestionRequester">
+										<suggestionColumns>
+											<Column>
+												<Label text="Requester Code"/>
+											</Column>
+											<Column>
+												<Label text="Requester Name"/>
+											</Column>
+										</suggestionColumns>
+										<suggestionRows>
+											<ColumnListItem>
+												<Label text="{mainModel>DdTextId}"/>
+												<Label text="{mainModel>Ddtext}"/>
+											</ColumnListItem>
+										</suggestionRows>
+									</MultiInput>
+								</fb:control>
+							</fb:FilterGroupItem>
+							<fb:FilterGroupItem name="ReservationNo" label="Reservation No" groupName="Group1" visibleInFilterBar="true">
+								<fb:control>
+									<MultiInput id="idReservationNoInput" width="auto" valueHelpRequest=".onReservationNoValueHelpRequest"
+										suggestionRows="{ path: 'mainModel>/RESNO', length: 1000 }" suggestionItemSelected="onSelectSuggestionReservationNo">
+										<suggestionColumns>
+											<Column>
+												<Label text="ReservationNo"/>
+											</Column>
+											<Column>
+												<Label text="ReservationNo"/>
+											</Column>
+										</suggestionColumns>
+										<suggestionRows>
+											<ColumnListItem>
+												<Label text="{mainModel>DdTextId}"/>
+												<Label text="{mainModel>Ddtext}"/>
+											</ColumnListItem>
+										</suggestionRows>
+									</MultiInput>
+								</fb:control>
+							</fb:FilterGroupItem>
+							<fb:FilterGroupItem name="RequestDate" label="Request Date" groupName="Group1" visibleInFilterBar="true">
+								<fb:control>
+									<DatePicker id="DP1" showCurrentDateButton="true" value="{ 'path':'mainModel>/FiltDate' }" valueFormat="yyyyMMdd" displayFormat="dd.MM.yyyy"/>
+									<!--<DateRangeSelection id="DRS1" class="DRS1"-->
+									<!--	value="{-->
+									<!--	'type': 'sap.ui.model.type.DateInterval', 'formatOptions': { 'pattern':'dd.MM.yyyy' },-->
+									<!--	'parts': [-->
+									<!--	{ 'type': 'sap.ui.model.type.Date', 'path': 'mainModel>/FiltDate' },-->
+									<!--	{ 'type': 'sap.ui.model.type.Date', 'path': 'mainModel>/FiltDate2' }-->
+									<!--	] }"-->
+									<!--	valueFormat="ddMMyyyy-ddMMyyyy"/>-->
+								</fb:control>
+							</fb:FilterGroupItem>
+						</fb:filterGroupItems>
+					</fb:FilterBar>
+				</f:content>
+			</f:DynamicPageHeader>
+		</f:header>
+		<f:content>
+			<ScrollContainer vertical="true" focusable="true" visible="true">
+				<Table id="idListTable" mode="MultiSelect" sticky="HeaderToolbar,ColumnHeaders" inset="false" items="{mainModel>/ReservationData}"
+					growing="true" growingThreshold="80" width="auto">
+					<headerToolbar>
+						<OverflowToolbar>
+							<Title text="{mainModel>/tableVisible/headerText}" level="H2"/>
+							<ToolbarSpacer/>
+							<Button tooltip="Add" icon="sap-icon://excel-attachment" type="Success" text="Serials Excel" visible="{mainModel>/tableVisible/posting}"
+								press="handleExcelSchema"/>
+							<Button tooltip="Add" icon="sap-icon://add" visible="{mainModel>/tableVisible/creating}" press="handleAddButtonPressed"/>
+							<Button tooltip="Remove" icon="sap-icon://less" visible="{mainModel>/tableVisible/creating}" press="onDeleteSelectedRows"/>
+							<!-- <Button tooltip="Sort" icon="sap-icon://sort" press="handleSortButtonPressed" />
+                        <Button tooltip="Filter" icon="sap-icon://filter" press="handleFilterButtonPressed" />
+                        <Button tooltip="Group" icon="sap-icon://group-2" press="handleGroupButtonPressed" /> -->
+						</OverflowToolbar>
+					</headerToolbar>
+					<columns>
+						<Column minScreenWidth="Tablet" demandPopin="true" width="8em">
+							<Label required="{mainModel>/tableVisible/creating}" text="Movement Type" maxLines="2" wrapping="true"/>
+						</Column>
+						<Column width="9em">
+							<Label required="{mainModel>/tableVisible/creating}" text="Material"/>
+						</Column>
+						<Column width="9em">
+							<Label text="Material Description" maxLines="2" wrapping="true"/>
+						</Column>
+						<Column width="9em" minScreenWidth="Tablet" demandPopin="true">
+							<Label text="Material Long Text" maxLines="3" wrapping="true"/>
+						</Column>
+						<Column width="8em" minScreenWidth="Tablet" demandPopin="true">
+							<Label required="{mainModel>/tableVisible/creating}" text="Plant"/>
+						</Column>
+						<Column width="8em" minScreenWidth="Tablet" demandPopin="true">
+							<Label text="Storage Location" maxLines="2" wrapping="true" required="{mainModel>/tableVisible/creating}"/>
+						</Column>
+						<Column width="8em" minScreenWidth="Tablet" demandPopin="true">
+							<Label text="SL Description" maxLines="2" wrapping="true"/>
+						</Column>
+						<Column minScreenWidth="Tablet" demandPopin="true" width="10em">
+							<Text text="Project"/>
+						</Column>
+						<Column width="9em" minScreenWidth="Tablet" demandPopin="true">
+							<Label text="Requested Quantity" maxLines="2" wrapping="true" required="{mainModel>/tableVisible/creating}"/>
+						</Column>
+						<Column visible="{mainModel>/tableVisible/creating}" minScreenWidth="Tablet" width="8em" demandPopin="true">
+							<Text text="Destination Plant" maxLines="2" wrapping="true"/>
+						</Column>
+						<Column visible="{mainModel>/tableVisible/creating}" width="8em" minScreenWidth="Tablet" demandPopin="true">
+							<Text text="Destination Storage" maxLines="2" wrapping="true"/>
+						</Column>
+						<Column visible="{mainModel>/tableVisible/creating}" width="8em" minScreenWidth="Tablet" demandPopin="true">
+							<Text text="DS Description" maxLines="2" wrapping="true"/>
+						</Column>
+						<Column visible="{mainModel>/tableVisible/creating}" minScreenWidth="Tablet" demandPopin="true" width="7rem">
+							<Text text="Valuation Type" maxLines="2" wrapping="true"/>
+						</Column>
+						<Column visible="{mainModel>/tableVisible/creating}" minScreenWidth="Tablet" demandPopin="true" width="12rem">
+							<Label text="Requester" required="{mainModel>/tableVisible/creating}"/>
+						</Column>
+						<Column visible="{mainModel>/tableVisible/creating}" minScreenWidth="Tablet" demandPopin="true" width="12rem">
+							<Label text="Requester Name"/>
+						</Column>
+						<Column visible="{mainModel>/tableVisible/creating}" minScreenWidth="Tablet" demandPopin="true" width="12rem">
+							<Label text="Approver" required="{mainModel>/tableVisible/creating}"/>
+						</Column>
+						<Column visible="{mainModel>/tableVisible/creating}" minScreenWidth="Tablet" demandPopin="true" width="12em">
+							<Text text="Allower"/>
+						</Column>
+						<Column minScreenWidth="Tablet" demandPopin="true" width="8em">
+							<Text text="Reservation No"/>
+						</Column>
+						<Column minScreenWidth="Tablet" demandPopin="true" visible="{= ${mainModel>/tableVisible/posting}}" width="11em">
+							<Text text="Asset No"/>
+						</Column>
+						<Column minScreenWidth="Tablet" demandPopin="true" visible="{= ${mainModel>/tableVisible/creating} || ${mainModel>/tableVisible/posting}}"
+							width="11em">
+							<Text text="Cost Center"/>
+						</Column>
+						<Column minScreenWidth="Tablet" demandPopin="true" width="10em">
+							<Label required="{mainModel>/isTsCodeEnabled}" text="TS Code"/>
+						</Column>
+						<Column minScreenWidth="Tablet" demandPopin="true" width="10em">
+							<Label required="{mainModel>/isTsCodeEnabled}" text="Location"/>
+						</Column>
+						<Column visible="{= ${mainModel>/tableVisible/document} || ${mainModel>/tableVisible/posting}}" minScreenWidth="Tablet" demandPopin="true"
+							width="8em">
+							<Text text="Receiving Plant"/>
+						</Column>
+						<Column visible="{= ${mainModel>/tableVisible/document} || ${mainModel>/tableVisible/posting}}" minScreenWidth="Tablet" demandPopin="true"
+							width="8em">
+							<Text text="Receiving Storage"/>
+						</Column>
+						<Column visible="{= ${mainModel>/tableVisible/document} || ${mainModel>/tableVisible/posting}}" minScreenWidth="Tablet" demandPopin="true"
+							width="12em">
+							<Text text="Requester"/>
+						</Column>
+						<Column visible="{= ${mainModel>/tableVisible/document} || ${mainModel>/tableVisible/posting}}" minScreenWidth="Tablet" demandPopin="true"
+							width="12em">
+							<Text text="Requester Name"/>
+						</Column>
+						<Column visible="{= ${mainModel>/tableVisible/document} || ${mainModel>/tableVisible/posting}}" minScreenWidth="Tablet" demandPopin="true"
+							width="8em">
+							<Text text="Status"/>
+						</Column>
+						<Column visible="{mainModel>/tableVisible/posting}" minScreenWidth="Tablet" demandPopin="true" width="11em">
+							<Label required="true" text="Posting Date"/>
+						</Column>
+						<Column minScreenWidth="Tablet" demandPopin="true" visible="{mainModel>/tableVisible/posting}" width="8em">
+							<Text text="Material Document"/>
+						</Column>
+						<Column visible="{= ${mainModel>/tableVisible/creating} || ${mainModel>/tableVisible/document} || ${mainModel>/tableVisible/posting}}"
+							minScreenWidth="Tablet" demandPopin="true" width="8em">
+							<Label required="false" text="Request Date"/>
+						</Column>
+						<Column visible="{mainModel>/tableVisible/posting}" minScreenWidth="Tablet" demandPopin="true" width="8em">
+							<Text text="Upload Serials"/>
+						</Column>
+					</columns>
+					<items>
+						<ColumnListItem>
+							<cells></cells>
+						</ColumnListItem>
+					</items>
+				</Table>
+			</ScrollContainer>
+		</f:content>
+		<!-- DynamicPage Footer -->
+		<f:footer>
+			<OverflowToolbar>
+				<Button icon="sap-icon://message-popup" text="{/messagesLength}" type="Emphasized" press="onMessageButtonPress"
+					visible="{= !!${/messagesLength}}"/>
+				<!-- <Button text="Save" /> -->
+				<ToolbarSpacer/>
+				<Button type="Accept" text="Save" icon="sap-icon://message-success" visible="{mainModel>/tableVisible/creating}" press="onSave"/>
+				<Button type="Accept" text="Approve" icon="sap-icon://message-success" visible="{mainModel>/tableVisible/document}" press="onApprove"/>
+				<Button type="Accept" text="Post" icon="sap-icon://message-success" visible="{mainModel>/tableVisible/posting}" press="onPost"/>
+				<Button type="Reject" text="Reject" icon="sap-icon://decline" visible="{mainModel>/tableVisible/document}" press="onReject"/>
+			</OverflowToolbar>
+		</f:footer>
+	</f:DynamicPage>
+</mvc:View>

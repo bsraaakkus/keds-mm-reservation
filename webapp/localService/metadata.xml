@@ -1,0 +1,1170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="1.0" xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:sap="http://www.sap.com/Protocols/SAPData">
+    <edmx:DataServices m:DataServiceVersion="2.0">
+        <Schema Namespace="ZMM_FIORI_SRV" xml:lang="en" sap:schema-version="1" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+            <Annotation Term="Core.SchemaVersion" String="1.0.0" xmlns="http://docs.oasis-open.org/odata/ns/edm"/>
+            <EntityType Name="GetList" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="CallType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Call Type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="CreateTenderNo" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Create Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ListTenderNo" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="List Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="CreateLot" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Create LOT" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotItemSearch" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="LOT Item Search" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="SearchHelpSet" Relationship="ZMM_FIORI_SRV.AscSearchHelp" FromRole="FromRole_AscSearchHelp" ToRole="ToRole_AscSearchHelp"/>
+                <NavigationProperty Name="RangeForTenderNoSet" Relationship="ZMM_FIORI_SRV.AscRangeForTenderNo" FromRole="FromRole_AscRangeForTenderNo" ToRole="ToRole_AscRangeForTenderNo"/>
+                <NavigationProperty Name="TenderHeaderSet" Relationship="ZMM_FIORI_SRV.AscTenderHeader" FromRole="FromRole_AscTenderHeader" ToRole="ToRole_AscTenderHeader"/>
+                <NavigationProperty Name="TenderItemSet" Relationship="ZMM_FIORI_SRV.AscTenderItem" FromRole="FromRole_AscTenderItem" ToRole="ToRole_AscTenderItem"/>
+                <NavigationProperty Name="EconomicFavourableSet" Relationship="ZMM_FIORI_SRV.AscEconomicFavourable" FromRole="FromRole_AscEconomicFavourable" ToRole="ToRole_AscEconomicFavourable"/>
+                <NavigationProperty Name="ItemDetailSet" Relationship="ZMM_FIORI_SRV.AscItemDetail" FromRole="FromRole_AscItemDetail" ToRole="ToRole_AscItemDetail"/>
+                <NavigationProperty Name="SearchHelpNameSet" Relationship="ZMM_FIORI_SRV.AscSearchHelpName" FromRole="FromRole_AscSearchHelpName" ToRole="ToRole_AscSearchHelpName"/>
+                <NavigationProperty Name="TenderTextSet" Relationship="ZMM_FIORI_SRV.AscTenderText" FromRole="FromRole_AscTenderText" ToRole="ToRole_AscTenderText"/>
+                <NavigationProperty Name="RangeForReservationMaterialSet" Relationship="ZMM_FIORI_SRV.AscRangeForReservationMaterial" FromRole="FromRole_AscRangeForReservationMaterial" ToRole="ToRole_AscRangeForReservationMaterial"/>
+                <NavigationProperty Name="RangeForReservationWerksSet" Relationship="ZMM_FIORI_SRV.AscRangeForReservationWerks" FromRole="FromRole_AscRangeForReservationWerks" ToRole="ToRole_AscRangeForReservationWerks"/>
+                <NavigationProperty Name="RangeForReservationLgortSet" Relationship="ZMM_FIORI_SRV.AscRangeForReservationLgort" FromRole="FromRole_AscRangeForReservationLgort" ToRole="ToRole_AscRangeForReservationLgort"/>
+                <NavigationProperty Name="RangeForReservationMatPspnrSet" Relationship="ZMM_FIORI_SRV.AscRangeForReservationMatPspnr" FromRole="FromRole_AscRangeForReservationMatPspnr" ToRole="ToRole_AscRangeForReservationMatPspnr"/>
+                <NavigationProperty Name="RangeForReservationUmwrkSet" Relationship="ZMM_FIORI_SRV.AscRangeForReservationUmwrk" FromRole="FromRole_AscRangeForReservationUmwrk" ToRole="ToRole_AscRangeForReservationUmwrk"/>
+                <NavigationProperty Name="RangeForReservationUmlgoSet" Relationship="ZMM_FIORI_SRV.AscRangeForReservationUmlgo" FromRole="FromRole_AscRangeForReservationUmlgo" ToRole="ToRole_AscRangeForReservationUmlgo"/>
+                <NavigationProperty Name="ReservationDataSet" Relationship="ZMM_FIORI_SRV.AscReservationData" FromRole="FromRole_AscReservationData" ToRole="ToRole_AscReservationData"/>
+                <NavigationProperty Name="ReservationLgortSet" Relationship="ZMM_FIORI_SRV.AscReservationLgort" FromRole="FromRole_AscReservationLgort" ToRole="ToRole_AscReservationLgort"/>
+                <NavigationProperty Name="RangeForCommitteMatDocSet" Relationship="ZMM_FIORI_SRV.AscRangeForCommitteMatDoc" FromRole="FromRole_AscRangeForCommitteMatDoc" ToRole="ToRole_AscRangeForCommitteMatDoc"/>
+                <NavigationProperty Name="RangeForCommitteMatDocYearSet" Relationship="ZMM_FIORI_SRV.AscRangeForCommitteMatDocYear" FromRole="FromRole_AscRangeForCommitteMatDocYear" ToRole="ToRole_AscRangeForCommitteMatDocYear"/>
+                <NavigationProperty Name="RangeForCommitteMatDocItemSet" Relationship="ZMM_FIORI_SRV.AscRangeForCommitteMatDocItem" FromRole="FromRole_AscRangeForCommitteMatDocItem" ToRole="ToRole_AscRangeForCommitteMatDocItem"/>
+                <NavigationProperty Name="RangeForCommitteMaterialSet" Relationship="ZMM_FIORI_SRV.AscRangeForCommitteMaterial" FromRole="FromRole_AscRangeForCommitteMaterial" ToRole="ToRole_AscRangeForCommitteMaterial"/>
+                <NavigationProperty Name="RangeForCommittePlantSet" Relationship="ZMM_FIORI_SRV.AscRangeForCommittePlant" FromRole="FromRole_AscRangeForCommittePlant" ToRole="ToRole_AscRangeForCommittePlant"/>
+                <NavigationProperty Name="RangeForCommitteLgortSet" Relationship="ZMM_FIORI_SRV.AscRangeForCommitteLgort" FromRole="FromRole_AscRangeForCommitteLgort" ToRole="ToRole_AscRangeForCommitteLgort"/>
+                <NavigationProperty Name="RangeForCommitteProjectSet" Relationship="ZMM_FIORI_SRV.AscRangeForCommitteProject" FromRole="FromRole_AscRangeForCommitteProject" ToRole="ToRole_AscRangeForCommitteProject"/>
+                <NavigationProperty Name="RangeForCommittePurchaseOrderSet" Relationship="ZMM_FIORI_SRV.AscRangeForCommittePurchaseOrder" FromRole="FromRole_AscRangeForCommittePurchaseOrder" ToRole="ToRole_AscRangeForCommittePurchaseOrder"/>
+                <NavigationProperty Name="CommitteApprovalSet" Relationship="ZMM_FIORI_SRV.AscCommitteApproval" FromRole="FromRole_AscCommitteApproval" ToRole="ToRole_AscCommitteApproval"/>
+                <NavigationProperty Name="TenderNoSet" Relationship="ZMM_FIORI_SRV.AscTenderNo" FromRole="FromRole_AscTenderNo" ToRole="ToRole_AscTenderNo"/>
+                <NavigationProperty Name="TenderLotSet" Relationship="ZMM_FIORI_SRV.AscTenderLot" FromRole="FromRole_AscTenderLot" ToRole="ToRole_AscTenderLot"/>
+            </EntityType>
+            <EntityType Name="RangeForTenderNo" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="GetListSet" Relationship="ZMM_FIORI_SRV.AscRangeForTenderNo" FromRole="ToRole_AscRangeForTenderNo" ToRole="FromRole_AscRangeForTenderNo"/>
+            </EntityType>
+            <EntityType Name="TenderHeader" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                    <PropertyRef Name="Mandt"/>
+                    <PropertyRef Name="TenderNo"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderNo" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Phases" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Phases" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderProcedure" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Tender Procedure" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderType" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Tender Type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ContractType" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Contract Type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderName" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tender Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ShortenTender" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Shorten Tender" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ShortenTenderReason" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Shorten Tender Reaso" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DatePublication" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Date of Publication" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DateSubmissionOffer" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Date Of Submission O" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DateRequestingDossier" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Date Of Requesting T" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DateClarification" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Date Of Clarificatio" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DateComplaints" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Date Of Complaints" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Purchaser" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Purchaser" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AlternativePurchaser" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Alternative Purchaser" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Budget" Type="Edm.Decimal" Nullable="false" Precision="12" Scale="3" sap:unicode="false" sap:label="Budget" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TextType" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Text Type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="WarrantyPeriod" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Warranty Period" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EndDateTender" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="End Date Of Tender" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AwardCriteria" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Awand Criteria" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PerformanceSecurity" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Performance Security" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderValidityDate" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Tender Validity Date" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedOn" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Changed On" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedAt" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Changed At" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedName" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Changed Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Incoterms" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Incoterms" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IncotermsPlace" Type="Edm.String" Nullable="false" MaxLength="70" sap:unicode="false" sap:label="Incoterms Place" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ListSpare" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="List Of Spare" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VariantAuthorised" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Variant Authorised" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PlacePerformanceField" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Place Of Performance" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ProfessionalRequirementText" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Professional Require" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EconomicRequirementText" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Economic Requirement" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TechnicalRequirementText" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Technical Requiremen" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ProfessionalTextProof" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Professional Require" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TechnicalRequirementProof" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Technical Requiremen" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="InsuranceTender" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Insurance of the Ten" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderDossier" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Documents attach to" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderTypeDetails" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Tender Type Details" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ProcurementText" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Public Procurement L" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DeliveryCondition" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Delivery Condition" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="TenderItem" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                    <PropertyRef Name="Mandt"/>
+                    <PropertyRef Name="TenderNo"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderNo" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PurchaseRequisition" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Purchase Requisition Number" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PurchaseRequisitionItem" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="Item number of purchase requisition" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotId" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Lot Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotName" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Lot Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Material" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Material Number" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Unit" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Purchase requisition unit of measure" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Plant" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Plant" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="CreatedBy" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Name of Person Responsible for Creating the Object" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ValudationPrice" Type="Edm.String" Nullable="false" MaxLength="11" sap:unicode="false" sap:label="Price in Purchase Requisition" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TotalPrice" Type="Edm.String" Nullable="false" MaxLength="13" sap:unicode="false" sap:label="Purchase requisition quantity" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="EconomicFavourable" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                    <PropertyRef Name="Mandt"/>
+                    <PropertyRef Name="TenderNo"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderNo" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotId" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Lot Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotName" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Lot Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PrNo" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="PR No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PrItem" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="PR Item" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedOn" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Changed On" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedAt" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Changed At" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedName" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Changed Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EconomicFavourableText" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Economic Favourable" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EconomicFavourablePercentage" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Economic Favourable" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="ItemDetail" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                    <PropertyRef Name="Mandt"/>
+                    <PropertyRef Name="TenderNo"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderNo" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotId" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Lot Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotName" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Lot Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Vendor" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Supplier" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedOn" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Changed On" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedName" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Changed Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedAt" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Changed At" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Materials" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Material" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="UnitOfMeasure" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Order Unit" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Quantity" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="3" sap:unicode="false" sap:label="PO Quantity" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SearchHelpName" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Name" Type="Edm.String" Nullable="false" MaxLength="30" sap:unicode="false" sap:label="Sh Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SaveData" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderNo" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="SaveReservationDataSet" Relationship="ZMM_FIORI_SRV.AscSaveReservationData" FromRole="FromRole_AscSaveReservationData" ToRole="ToRole_AscSaveReservationData"/>
+                <NavigationProperty Name="SaveTenderTextSet" Relationship="ZMM_FIORI_SRV.AscSaveTenderText" FromRole="FromRole_AscSaveTenderText" ToRole="ToRole_AscSaveTenderText"/>
+                <NavigationProperty Name="SaveReturnSet" Relationship="ZMM_FIORI_SRV.AscSaveReturn" FromRole="FromRole_AscSaveReturn" ToRole="ToRole_AscSaveReturn"/>
+                <NavigationProperty Name="SaveTenderItemDetailSet" Relationship="ZMM_FIORI_SRV.AscSaveTenderItemDetail" FromRole="FromRole_AscSaveTenderItemDetail" ToRole="ToRole_AscSaveTenderItemDetail"/>
+                <NavigationProperty Name="SaveEconomicFavourableSet" Relationship="ZMM_FIORI_SRV.AscSaveEconomicFavourable" FromRole="FromRole_AscSaveEconomicFavourable" ToRole="ToRole_AscSaveEconomicFavourable"/>
+                <NavigationProperty Name="SaveTenderItemSet" Relationship="ZMM_FIORI_SRV.AscSaveTenderItem" FromRole="FromRole_AscSaveTenderItem" ToRole="ToRole_AscSaveTenderItem"/>
+                <NavigationProperty Name="SaveTenderHeaderSet" Relationship="ZMM_FIORI_SRV.AscSaveTenderHeader" FromRole="FromRole_AscSaveTenderHeader" ToRole="ToRole_AscSaveTenderHeader"/>
+            </EntityType>
+            <EntityType Name="SaveTenderHeader" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                    <PropertyRef Name="Mandt"/>
+                    <PropertyRef Name="TenderNo"/>
+                    <PropertyRef Name="Phases"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderNo" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Phases" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Phases" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderProcedure" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Tender Procedure" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderType" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Tender Type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ContractType" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Contract Type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderName" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Tender Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ShortenTender" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Shorten Tender" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ShortenTenderReason" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Shorten Tender Reaso" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DatePublication" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Date of Publication" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DateSubmissionOffer" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Date Of Submission O" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DateRequestingDossier" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Date Of Requesting T" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DateClarification" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Date Of Clarificatio" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DateComplaints" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Date Of Complaints" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Purchaser" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Purchaser" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Budget" Type="Edm.Decimal" Nullable="false" Precision="12" Scale="3" sap:unicode="false" sap:label="Budget" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TextType" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Text Type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="WarrantyPeriod" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Warranty Period" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EndDateTender" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="End Date Of Tender" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="AwardCriteria" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Awand Criteria" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PerformanceSecurity" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Performance Security" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderValidityDate" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Tender Validity Date" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedOn" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Changed On" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedAt" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Changed At" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedName" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Changed Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Incoterms" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Incoterms" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="IncotermsPlace" Type="Edm.String" Nullable="false" MaxLength="70" sap:unicode="false" sap:label="Incoterms Place" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ListSpare" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="List Of Spare" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="VariantAuthorised" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Variant Authorised" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PlacePerformanceField" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Place Of Performance" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ProfessionalRequirementText" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Professional Require" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EconomicRequirementText" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Economic Requirement" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TechnicalRequirementText" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Technical Requiremen" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ProfessionalTextProof" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Professional Require" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TechnicalRequirementProof" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Technical Requiremen" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="InsuranceTender" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Insurance of the Ten" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderDossier" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Documents attach to" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderTypeDetails" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Tender Type Details" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ProcurementText" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Public Procurement L" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DeliveryCondition" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Delivery Condition" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SaveTenderItem" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                    <PropertyRef Name="Mandt"/>
+                    <PropertyRef Name="TenderNo"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderNo" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotId" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Lot Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotName" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Lot Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PrNo" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="PR No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PrItem" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="PR Item" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedOn" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Changed On" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedAt" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Changed At" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedName" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Changed Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EconomicFavourableText" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Economic Favourable" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EconomicFavourablePercentage" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Economic Favourable" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SaveEconomicFavourable" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                    <PropertyRef Name="Mandt"/>
+                    <PropertyRef Name="TenderNo"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderNo" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotId" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Lot Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotName" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Lot Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PrNo" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="PR No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PrItem" Type="Edm.String" Nullable="false" MaxLength="5" sap:unicode="false" sap:label="PR Item" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedOn" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Changed On" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedAt" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Changed At" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedName" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Changed Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EconomicFavourableText" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Economic Favourable" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="EconomicFavourablePercentage" Type="Edm.String" Nullable="false" MaxLength="256" sap:unicode="false" sap:label="Economic Favourable" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SaveTenderItemDetail" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                    <PropertyRef Name="Mandt"/>
+                    <PropertyRef Name="TenderNo"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderNo" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotId" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Lot Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotName" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Lot Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Vendor" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Supplier" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedOn" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Changed On" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedName" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Changed Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ChangedAt" Type="Edm.DateTime" Nullable="false" Precision="7" sap:unicode="false" sap:label="Changed At" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Materials" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Material" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="UnitOfMeasure" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Order Unit" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Quantity" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="3" sap:unicode="false" sap:label="PO Quantity" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SaveReturn" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Type" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Message type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Id" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Message Class" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Number" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Message Number" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Message" Type="Edm.String" Nullable="false" MaxLength="220" sap:unicode="false" sap:label="Message Text" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LogNo" Type="Edm.String" Nullable="false" MaxLength="20" sap:unicode="false" sap:label="Log Number" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LogMsgNo" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="Message Number" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MessageV1" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Message Variable" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MessageV2" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Message Variable" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MessageV3" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Message Variable" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MessageV4" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Message Variable" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Parameter" Type="Edm.String" Nullable="false" MaxLength="32" sap:unicode="false" sap:label="Parameter Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Row" Type="Edm.Int32" Nullable="false" sap:unicode="false" sap:label="Parameter line" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Field" Type="Edm.String" Nullable="false" MaxLength="30" sap:unicode="false" sap:label="Field name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="System" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Logical system" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SaveTenderText" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                    <PropertyRef Name="Mandt"/>
+                    <PropertyRef Name="TenderNo"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderNo" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TextTitle" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Tender Text Title" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Text" Type="Edm.String" Nullable="false" sap:unicode="false" sap:label="Text" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="TenderText" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                    <PropertyRef Name="Mandt"/>
+                    <PropertyRef Name="TenderNo"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderNo" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TextTitle" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Tender Text Title" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Text" Type="Edm.String" Nullable="false" sap:unicode="false" sap:label="Text" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForReservationMaterial" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Material" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Material" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForReservationWerks" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Plant" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Plant" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForReservationLgort" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Location" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Location" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForReservationMatPspnr" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="24" sap:unicode="false" sap:label="WBS Element" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="24" sap:unicode="false" sap:label="WBS Element" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForReservationUmwrk" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Receiving plant" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Receiving plant" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForReservationUmlgo" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Receiving SLoc." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Receiving SLoc." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="ReservationData" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Matnr" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Material" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Plant" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Plant" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Lgort" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Location" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ReservationType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Reservation Type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MatPspnr" Type="Edm.String" Nullable="false" MaxLength="24" sap:unicode="false" sap:label="WBS Element" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Menge" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="3" sap:unicode="false" sap:label="Quantity" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Meins" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Base Unit" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DestinationPlant" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Destination Plant" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DestinationLgort" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Destination Storage" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Requester" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Requester" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Member1" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="1st Member" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Member2" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="2nd Member" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Username" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="User Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Status" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Reservation Status" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PostingDate" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Posting Date" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SaveReservationData" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Matnr" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Material" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Plant" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Plant" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Lgort" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Location" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ReservationType" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Reservation Type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MatPspnr" Type="Edm.String" Nullable="false" MaxLength="24" sap:unicode="false" sap:label="WBS Element" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Menge" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="3" sap:unicode="false" sap:label="Quantity" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Meins" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Base Unit" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DestinationPlant" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Destination Plant" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DestinationLgort" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Destination Storage" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Requester" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Requester" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Member1" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="1st Member" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Member2" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="2nd Member" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Username" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="User Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Status" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Reservation Status" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="PostingDate" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Posting Date" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="ReservationLgort" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DestinationLgort" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Destination Storage" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForCommitteMatDoc" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Material Doc." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Material Doc." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForCommitteMatDocYear" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Mat. Doc. Year" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Mat. Doc. Year" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForCommitteMatDocItem" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Mat. Doc.Item" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Mat. Doc.Item" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForCommitteMaterial" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Material" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Material" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForCommittePlant" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Plant" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Plant" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForCommitteLgort" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Location" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Location" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForCommitteProject" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="24" sap:unicode="false" sap:label="WBS Element" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="24" sap:unicode="false" sap:label="WBS Element" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="RangeForCommittePurchaseOrder" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="INCL/EXCL" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Option" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Purchasing Doc." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Purchasing Doc." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="CommitteApproval" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                    <PropertyRef Name="Mandt"/>
+                    <PropertyRef Name="Mblnr"/>
+                    <PropertyRef Name="Mjahr"/>
+                    <PropertyRef Name="Zeile"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mblnr" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Material Doc." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mjahr" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Mat. Doc. Year" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Zeile" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Mat. Doc.Item" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Matnr" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="Material" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Plant" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Plant" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Lgort" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Location" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="MatPspnr" Type="Edm.String" Nullable="false" MaxLength="24" sap:unicode="false" sap:label="WBS Element" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Ebeln" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Purchasing Doc." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="WfmCode" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Transfer Code" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="SearchHelp" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Domname" Type="Edm.String" Nullable="false" MaxLength="30" sap:unicode="false" sap:label="Domain" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Valpos" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Value key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Ddlanguage" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Lang." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DomvalueL" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Lower Value" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DomvalueH" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Dom.upper limit" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Ddtext" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Short Description" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DomvalLd" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Lower limit" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="DomvalHd" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Upper Limit" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Appval" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="App" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <NavigationProperty Name="GetListSet" Relationship="ZMM_FIORI_SRV.AscSearchHelp" FromRole="ToRole_AscSearchHelp" ToRole="FromRole_AscSearchHelp"/>
+            </EntityType>
+            <EntityType Name="TenderNo" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Sign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Type of SIGN component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Option" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of OPTION component in row type of a Ranges type" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Low" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="High" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityType Name="TenderLot" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="Key"/>
+                    <PropertyRef Name="Mandt"/>
+                    <PropertyRef Name="TenderNo"/>
+                    <PropertyRef Name="LotId"/>
+                </Key>
+                <Property Name="Key" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Key" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="Mandt" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Client" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="TenderNo" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Tender No" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotId" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Lot Id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="LotName" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Lot Name" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <Association Name="AscSaveTenderHeader" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.SaveData" Multiplicity="1" Role="FromRole_AscSaveTenderHeader"/>
+                <End Type="ZMM_FIORI_SRV.SaveTenderHeader" Multiplicity="*" Role="ToRole_AscSaveTenderHeader"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscSaveTenderHeader">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscSaveTenderHeader">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscSaveTenderItem" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.SaveData" Multiplicity="1" Role="FromRole_AscSaveTenderItem"/>
+                <End Type="ZMM_FIORI_SRV.SaveTenderItem" Multiplicity="*" Role="ToRole_AscSaveTenderItem"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscSaveTenderItem">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscSaveTenderItem">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscSaveEconomicFavourable" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.SaveData" Multiplicity="1" Role="FromRole_AscSaveEconomicFavourable"/>
+                <End Type="ZMM_FIORI_SRV.SaveEconomicFavourable" Multiplicity="*" Role="ToRole_AscSaveEconomicFavourable"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscSaveEconomicFavourable">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscSaveEconomicFavourable">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscSaveTenderItemDetail" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.SaveData" Multiplicity="1" Role="FromRole_AscSaveTenderItemDetail"/>
+                <End Type="ZMM_FIORI_SRV.SaveTenderItemDetail" Multiplicity="*" Role="ToRole_AscSaveTenderItemDetail"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscSaveTenderItemDetail">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscSaveTenderItemDetail">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscSaveReturn" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.SaveData" Multiplicity="1" Role="FromRole_AscSaveReturn"/>
+                <End Type="ZMM_FIORI_SRV.SaveReturn" Multiplicity="*" Role="ToRole_AscSaveReturn"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscSaveReturn">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscSaveReturn">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscSaveTenderText" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.SaveData" Multiplicity="1" Role="FromRole_AscSaveTenderText"/>
+                <End Type="ZMM_FIORI_SRV.SaveTenderText" Multiplicity="*" Role="ToRole_AscSaveTenderText"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscSaveTenderText">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscSaveTenderText">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscSaveReservationData" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.SaveData" Multiplicity="1" Role="FromRole_AscSaveReservationData"/>
+                <End Type="ZMM_FIORI_SRV.SaveReservationData" Multiplicity="*" Role="ToRole_AscSaveReservationData"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscSaveReservationData">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscSaveReservationData">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForTenderNo" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForTenderNo"/>
+                <End Type="ZMM_FIORI_SRV.RangeForTenderNo" Multiplicity="*" Role="ToRole_AscRangeForTenderNo"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForTenderNo">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForTenderNo">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscTenderHeader" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscTenderHeader"/>
+                <End Type="ZMM_FIORI_SRV.TenderHeader" Multiplicity="*" Role="ToRole_AscTenderHeader"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscTenderHeader">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscTenderHeader">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscTenderItem" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscTenderItem"/>
+                <End Type="ZMM_FIORI_SRV.TenderItem" Multiplicity="*" Role="ToRole_AscTenderItem"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscTenderItem">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscTenderItem">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscEconomicFavourable" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscEconomicFavourable"/>
+                <End Type="ZMM_FIORI_SRV.EconomicFavourable" Multiplicity="*" Role="ToRole_AscEconomicFavourable"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscEconomicFavourable">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscEconomicFavourable">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscItemDetail" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscItemDetail"/>
+                <End Type="ZMM_FIORI_SRV.ItemDetail" Multiplicity="*" Role="ToRole_AscItemDetail"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscItemDetail">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscItemDetail">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscSearchHelpName" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscSearchHelpName"/>
+                <End Type="ZMM_FIORI_SRV.SearchHelpName" Multiplicity="*" Role="ToRole_AscSearchHelpName"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscSearchHelpName">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscSearchHelpName">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscTenderText" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscTenderText"/>
+                <End Type="ZMM_FIORI_SRV.TenderText" Multiplicity="*" Role="ToRole_AscTenderText"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscTenderText">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscTenderText">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForReservationMaterial" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForReservationMaterial"/>
+                <End Type="ZMM_FIORI_SRV.RangeForReservationMaterial" Multiplicity="*" Role="ToRole_AscRangeForReservationMaterial"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForReservationMaterial">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForReservationMaterial">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForReservationWerks" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForReservationWerks"/>
+                <End Type="ZMM_FIORI_SRV.RangeForReservationWerks" Multiplicity="*" Role="ToRole_AscRangeForReservationWerks"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForReservationWerks">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForReservationWerks">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForReservationLgort" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForReservationLgort"/>
+                <End Type="ZMM_FIORI_SRV.RangeForReservationLgort" Multiplicity="*" Role="ToRole_AscRangeForReservationLgort"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForReservationLgort">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForReservationLgort">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForReservationMatPspnr" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForReservationMatPspnr"/>
+                <End Type="ZMM_FIORI_SRV.RangeForReservationMatPspnr" Multiplicity="*" Role="ToRole_AscRangeForReservationMatPspnr"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForReservationMatPspnr">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForReservationMatPspnr">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForReservationUmwrk" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForReservationUmwrk"/>
+                <End Type="ZMM_FIORI_SRV.RangeForReservationUmwrk" Multiplicity="*" Role="ToRole_AscRangeForReservationUmwrk"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForReservationUmwrk">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForReservationUmwrk">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForReservationUmlgo" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForReservationUmlgo"/>
+                <End Type="ZMM_FIORI_SRV.RangeForReservationUmlgo" Multiplicity="*" Role="ToRole_AscRangeForReservationUmlgo"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForReservationUmlgo">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForReservationUmlgo">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscReservationData" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscReservationData"/>
+                <End Type="ZMM_FIORI_SRV.ReservationData" Multiplicity="*" Role="ToRole_AscReservationData"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscReservationData">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscReservationData">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscReservationLgort" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscReservationLgort"/>
+                <End Type="ZMM_FIORI_SRV.ReservationLgort" Multiplicity="*" Role="ToRole_AscReservationLgort"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscReservationLgort">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscReservationLgort">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForCommitteMatDoc" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForCommitteMatDoc"/>
+                <End Type="ZMM_FIORI_SRV.RangeForCommitteMatDoc" Multiplicity="*" Role="ToRole_AscRangeForCommitteMatDoc"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForCommitteMatDoc">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForCommitteMatDoc">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForCommitteMatDocYear" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForCommitteMatDocYear"/>
+                <End Type="ZMM_FIORI_SRV.RangeForCommitteMatDocYear" Multiplicity="*" Role="ToRole_AscRangeForCommitteMatDocYear"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForCommitteMatDocYear">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForCommitteMatDocYear">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForCommitteMatDocItem" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForCommitteMatDocItem"/>
+                <End Type="ZMM_FIORI_SRV.RangeForCommitteMatDocItem" Multiplicity="*" Role="ToRole_AscRangeForCommitteMatDocItem"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForCommitteMatDocItem">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForCommitteMatDocItem">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForCommitteMaterial" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForCommitteMaterial"/>
+                <End Type="ZMM_FIORI_SRV.RangeForCommitteMaterial" Multiplicity="*" Role="ToRole_AscRangeForCommitteMaterial"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForCommitteMaterial">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForCommitteMaterial">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForCommittePlant" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForCommittePlant"/>
+                <End Type="ZMM_FIORI_SRV.RangeForCommittePlant" Multiplicity="*" Role="ToRole_AscRangeForCommittePlant"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForCommittePlant">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForCommittePlant">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForCommitteLgort" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForCommitteLgort"/>
+                <End Type="ZMM_FIORI_SRV.RangeForCommitteLgort" Multiplicity="*" Role="ToRole_AscRangeForCommitteLgort"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForCommitteLgort">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForCommitteLgort">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForCommitteProject" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForCommitteProject"/>
+                <End Type="ZMM_FIORI_SRV.RangeForCommitteProject" Multiplicity="*" Role="ToRole_AscRangeForCommitteProject"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForCommitteProject">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForCommitteProject">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscRangeForCommittePurchaseOrder" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscRangeForCommittePurchaseOrder"/>
+                <End Type="ZMM_FIORI_SRV.RangeForCommittePurchaseOrder" Multiplicity="*" Role="ToRole_AscRangeForCommittePurchaseOrder"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscRangeForCommittePurchaseOrder">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscRangeForCommittePurchaseOrder">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscCommitteApproval" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscCommitteApproval"/>
+                <End Type="ZMM_FIORI_SRV.CommitteApproval" Multiplicity="*" Role="ToRole_AscCommitteApproval"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscCommitteApproval">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscCommitteApproval">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscTenderNo" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscTenderNo"/>
+                <End Type="ZMM_FIORI_SRV.TenderNo" Multiplicity="*" Role="ToRole_AscTenderNo"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscTenderNo">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscTenderNo">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscTenderLot" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscTenderLot"/>
+                <End Type="ZMM_FIORI_SRV.TenderLot" Multiplicity="*" Role="ToRole_AscTenderLot"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscTenderLot">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscTenderLot">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="AscSearchHelp" sap:content-version="1">
+                <End Type="ZMM_FIORI_SRV.GetList" Multiplicity="1" Role="FromRole_AscSearchHelp"/>
+                <End Type="ZMM_FIORI_SRV.SearchHelp" Multiplicity="*" Role="ToRole_AscSearchHelp"/>
+                <ReferentialConstraint>
+                    <Principal Role="FromRole_AscSearchHelp">
+                        <PropertyRef Name="Key"/>
+                    </Principal>
+                    <Dependent Role="ToRole_AscSearchHelp">
+                        <PropertyRef Name="Key"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <EntityContainer Name="ZMM_FIORI_SRV_Entities" m:IsDefaultEntityContainer="true" sap:supported-formats="atom json xlsx">
+                <EntitySet Name="GetListSet" EntityType="ZMM_FIORI_SRV.GetList" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForTenderNoSet" EntityType="ZMM_FIORI_SRV.RangeForTenderNo" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="TenderHeaderSet" EntityType="ZMM_FIORI_SRV.TenderHeader" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="TenderItemSet" EntityType="ZMM_FIORI_SRV.TenderItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="EconomicFavourableSet" EntityType="ZMM_FIORI_SRV.EconomicFavourable" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="ItemDetailSet" EntityType="ZMM_FIORI_SRV.ItemDetail" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SearchHelpNameSet" EntityType="ZMM_FIORI_SRV.SearchHelpName" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SaveDataSet" EntityType="ZMM_FIORI_SRV.SaveData" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SaveTenderHeaderSet" EntityType="ZMM_FIORI_SRV.SaveTenderHeader" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SaveTenderItemSet" EntityType="ZMM_FIORI_SRV.SaveTenderItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SaveEconomicFavourableSet" EntityType="ZMM_FIORI_SRV.SaveEconomicFavourable" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SaveTenderItemDetailSet" EntityType="ZMM_FIORI_SRV.SaveTenderItemDetail" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SaveReturnSet" EntityType="ZMM_FIORI_SRV.SaveReturn" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SaveTenderTextSet" EntityType="ZMM_FIORI_SRV.SaveTenderText" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="TenderTextSet" EntityType="ZMM_FIORI_SRV.TenderText" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForReservationMaterialSet" EntityType="ZMM_FIORI_SRV.RangeForReservationMaterial" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForReservationWerksSet" EntityType="ZMM_FIORI_SRV.RangeForReservationWerks" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForReservationLgortSet" EntityType="ZMM_FIORI_SRV.RangeForReservationLgort" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForReservationMatPspnrSet" EntityType="ZMM_FIORI_SRV.RangeForReservationMatPspnr" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForReservationUmwrkSet" EntityType="ZMM_FIORI_SRV.RangeForReservationUmwrk" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForReservationUmlgoSet" EntityType="ZMM_FIORI_SRV.RangeForReservationUmlgo" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="ReservationDataSet" EntityType="ZMM_FIORI_SRV.ReservationData" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SaveReservationDataSet" EntityType="ZMM_FIORI_SRV.SaveReservationData" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="ReservationLgortSet" EntityType="ZMM_FIORI_SRV.ReservationLgort" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForCommitteMatDocSet" EntityType="ZMM_FIORI_SRV.RangeForCommitteMatDoc" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForCommitteMatDocYearSet" EntityType="ZMM_FIORI_SRV.RangeForCommitteMatDocYear" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForCommitteMatDocItemSet" EntityType="ZMM_FIORI_SRV.RangeForCommitteMatDocItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForCommitteMaterialSet" EntityType="ZMM_FIORI_SRV.RangeForCommitteMaterial" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForCommittePlantSet" EntityType="ZMM_FIORI_SRV.RangeForCommittePlant" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForCommitteLgortSet" EntityType="ZMM_FIORI_SRV.RangeForCommitteLgort" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForCommitteProjectSet" EntityType="ZMM_FIORI_SRV.RangeForCommitteProject" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="RangeForCommittePurchaseOrderSet" EntityType="ZMM_FIORI_SRV.RangeForCommittePurchaseOrder" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="CommitteApprovalSet" EntityType="ZMM_FIORI_SRV.CommitteApproval" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="SearchHelpSet" EntityType="ZMM_FIORI_SRV.SearchHelp" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="TenderNoSet" EntityType="ZMM_FIORI_SRV.TenderNo" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <EntitySet Name="TenderLotSet" EntityType="ZMM_FIORI_SRV.TenderLot" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+                <AssociationSet Name="AscRangeForCommitteMatDocItemSet" Association="ZMM_FIORI_SRV.AscRangeForCommitteMatDocItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForCommitteMatDocItem"/>
+                    <End EntitySet="RangeForCommitteMatDocItemSet" Role="ToRole_AscRangeForCommitteMatDocItem"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForCommitteMaterialSet" Association="ZMM_FIORI_SRV.AscRangeForCommitteMaterial" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForCommitteMaterial"/>
+                    <End EntitySet="RangeForCommitteMaterialSet" Role="ToRole_AscRangeForCommitteMaterial"/>
+                </AssociationSet>
+                <AssociationSet Name="AscSaveTenderItemSet" Association="ZMM_FIORI_SRV.AscSaveTenderItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="SaveDataSet" Role="FromRole_AscSaveTenderItem"/>
+                    <End EntitySet="SaveTenderItemSet" Role="ToRole_AscSaveTenderItem"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForReservationMaterialSet" Association="ZMM_FIORI_SRV.AscRangeForReservationMaterial" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForReservationMaterial"/>
+                    <End EntitySet="RangeForReservationMaterialSet" Role="ToRole_AscRangeForReservationMaterial"/>
+                </AssociationSet>
+                <AssociationSet Name="AscSaveReservationDataSet" Association="ZMM_FIORI_SRV.AscSaveReservationData" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="SaveDataSet" Role="FromRole_AscSaveReservationData"/>
+                    <End EntitySet="SaveReservationDataSet" Role="ToRole_AscSaveReservationData"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForCommitteLgortSet" Association="ZMM_FIORI_SRV.AscRangeForCommitteLgort" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForCommitteLgort"/>
+                    <End EntitySet="RangeForCommitteLgortSet" Role="ToRole_AscRangeForCommitteLgort"/>
+                </AssociationSet>
+                <AssociationSet Name="AscReservationLgortSet" Association="ZMM_FIORI_SRV.AscReservationLgort" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscReservationLgort"/>
+                    <End EntitySet="ReservationLgortSet" Role="ToRole_AscReservationLgort"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForCommittePurchaseOrderSet" Association="ZMM_FIORI_SRV.AscRangeForCommittePurchaseOrder" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForCommittePurchaseOrder"/>
+                    <End EntitySet="RangeForCommittePurchaseOrderSet" Role="ToRole_AscRangeForCommittePurchaseOrder"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForReservationWerksSet" Association="ZMM_FIORI_SRV.AscRangeForReservationWerks" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForReservationWerks"/>
+                    <End EntitySet="RangeForReservationWerksSet" Role="ToRole_AscRangeForReservationWerks"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForReservationUmwrkSet" Association="ZMM_FIORI_SRV.AscRangeForReservationUmwrk" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForReservationUmwrk"/>
+                    <End EntitySet="RangeForReservationUmwrkSet" Role="ToRole_AscRangeForReservationUmwrk"/>
+                </AssociationSet>
+                <AssociationSet Name="AscEconomicFavourableSet" Association="ZMM_FIORI_SRV.AscEconomicFavourable" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscEconomicFavourable"/>
+                    <End EntitySet="EconomicFavourableSet" Role="ToRole_AscEconomicFavourable"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForCommitteMatDocSet" Association="ZMM_FIORI_SRV.AscRangeForCommitteMatDoc" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForCommitteMatDoc"/>
+                    <End EntitySet="RangeForCommitteMatDocSet" Role="ToRole_AscRangeForCommitteMatDoc"/>
+                </AssociationSet>
+                <AssociationSet Name="AscItemDetailSet" Association="ZMM_FIORI_SRV.AscItemDetail" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscItemDetail"/>
+                    <End EntitySet="ItemDetailSet" Role="ToRole_AscItemDetail"/>
+                </AssociationSet>
+                <AssociationSet Name="AscCommitteApprovalSet" Association="ZMM_FIORI_SRV.AscCommitteApproval" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscCommitteApproval"/>
+                    <End EntitySet="CommitteApprovalSet" Role="ToRole_AscCommitteApproval"/>
+                </AssociationSet>
+                <AssociationSet Name="AscSearchHelpSet" Association="ZMM_FIORI_SRV.AscSearchHelp" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscSearchHelp"/>
+                    <End EntitySet="SearchHelpSet" Role="ToRole_AscSearchHelp"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForReservationLgortSet" Association="ZMM_FIORI_SRV.AscRangeForReservationLgort" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForReservationLgort"/>
+                    <End EntitySet="RangeForReservationLgortSet" Role="ToRole_AscRangeForReservationLgort"/>
+                </AssociationSet>
+                <AssociationSet Name="AscSaveEconomicFavourableSet" Association="ZMM_FIORI_SRV.AscSaveEconomicFavourable" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="SaveDataSet" Role="FromRole_AscSaveEconomicFavourable"/>
+                    <End EntitySet="SaveEconomicFavourableSet" Role="ToRole_AscSaveEconomicFavourable"/>
+                </AssociationSet>
+                <AssociationSet Name="AscSaveTenderHeaderSet" Association="ZMM_FIORI_SRV.AscSaveTenderHeader" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="SaveDataSet" Role="FromRole_AscSaveTenderHeader"/>
+                    <End EntitySet="SaveTenderHeaderSet" Role="ToRole_AscSaveTenderHeader"/>
+                </AssociationSet>
+                <AssociationSet Name="AscTenderLotSet" Association="ZMM_FIORI_SRV.AscTenderLot" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscTenderLot"/>
+                    <End EntitySet="TenderLotSet" Role="ToRole_AscTenderLot"/>
+                </AssociationSet>
+                <AssociationSet Name="AscSaveReturnSet" Association="ZMM_FIORI_SRV.AscSaveReturn" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="SaveDataSet" Role="FromRole_AscSaveReturn"/>
+                    <End EntitySet="SaveReturnSet" Role="ToRole_AscSaveReturn"/>
+                </AssociationSet>
+                <AssociationSet Name="AscSaveTenderItemDetailSet" Association="ZMM_FIORI_SRV.AscSaveTenderItemDetail" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="SaveDataSet" Role="FromRole_AscSaveTenderItemDetail"/>
+                    <End EntitySet="SaveTenderItemDetailSet" Role="ToRole_AscSaveTenderItemDetail"/>
+                </AssociationSet>
+                <AssociationSet Name="AscTenderItemSet" Association="ZMM_FIORI_SRV.AscTenderItem" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscTenderItem"/>
+                    <End EntitySet="TenderItemSet" Role="ToRole_AscTenderItem"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForReservationUmlgoSet" Association="ZMM_FIORI_SRV.AscRangeForReservationUmlgo" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForReservationUmlgo"/>
+                    <End EntitySet="RangeForReservationUmlgoSet" Role="ToRole_AscRangeForReservationUmlgo"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForCommitteMatDocYearSet" Association="ZMM_FIORI_SRV.AscRangeForCommitteMatDocYear" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForCommitteMatDocYear"/>
+                    <End EntitySet="RangeForCommitteMatDocYearSet" Role="ToRole_AscRangeForCommitteMatDocYear"/>
+                </AssociationSet>
+                <AssociationSet Name="AscSaveTenderTextSet" Association="ZMM_FIORI_SRV.AscSaveTenderText" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="SaveDataSet" Role="FromRole_AscSaveTenderText"/>
+                    <End EntitySet="SaveTenderTextSet" Role="ToRole_AscSaveTenderText"/>
+                </AssociationSet>
+                <AssociationSet Name="AscTenderTextSet" Association="ZMM_FIORI_SRV.AscTenderText" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscTenderText"/>
+                    <End EntitySet="TenderTextSet" Role="ToRole_AscTenderText"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForTenderNoSet" Association="ZMM_FIORI_SRV.AscRangeForTenderNo" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForTenderNo"/>
+                    <End EntitySet="RangeForTenderNoSet" Role="ToRole_AscRangeForTenderNo"/>
+                </AssociationSet>
+                <AssociationSet Name="AscTenderNoSet" Association="ZMM_FIORI_SRV.AscTenderNo" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscTenderNo"/>
+                    <End EntitySet="TenderNoSet" Role="ToRole_AscTenderNo"/>
+                </AssociationSet>
+                <AssociationSet Name="AscTenderHeaderSet" Association="ZMM_FIORI_SRV.AscTenderHeader" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscTenderHeader"/>
+                    <End EntitySet="TenderHeaderSet" Role="ToRole_AscTenderHeader"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForCommittePlantSet" Association="ZMM_FIORI_SRV.AscRangeForCommittePlant" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForCommittePlant"/>
+                    <End EntitySet="RangeForCommittePlantSet" Role="ToRole_AscRangeForCommittePlant"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForCommitteProjectSet" Association="ZMM_FIORI_SRV.AscRangeForCommitteProject" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForCommitteProject"/>
+                    <End EntitySet="RangeForCommitteProjectSet" Role="ToRole_AscRangeForCommitteProject"/>
+                </AssociationSet>
+                <AssociationSet Name="AscRangeForReservationMatPspnrSet" Association="ZMM_FIORI_SRV.AscRangeForReservationMatPspnr" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscRangeForReservationMatPspnr"/>
+                    <End EntitySet="RangeForReservationMatPspnrSet" Role="ToRole_AscRangeForReservationMatPspnr"/>
+                </AssociationSet>
+                <AssociationSet Name="AscSearchHelpNameSet" Association="ZMM_FIORI_SRV.AscSearchHelpName" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscSearchHelpName"/>
+                    <End EntitySet="SearchHelpNameSet" Role="ToRole_AscSearchHelpName"/>
+                </AssociationSet>
+                <AssociationSet Name="AscReservationDataSet" Association="ZMM_FIORI_SRV.AscReservationData" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1">
+                    <End EntitySet="GetListSet" Role="FromRole_AscReservationData"/>
+                    <End EntitySet="ReservationDataSet" Role="ToRole_AscReservationData"/>
+                </AssociationSet>
+            </EntityContainer>
+            <atom:link rel="self" href="http://localhost:8080/webidedispatcher/destinations/DS4/sap/opu/odata/sap/ZMM_FIORI_SRV/$metadata" xmlns:atom="http://www.w3.org/2005/Atom"/>
+            <atom:link rel="latest-version" href="http://localhost:8080/webidedispatcher/destinations/DS4/sap/opu/odata/sap/ZMM_FIORI_SRV/$metadata" xmlns:atom="http://www.w3.org/2005/Atom"/>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>
